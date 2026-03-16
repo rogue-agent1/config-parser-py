@@ -1,0 +1,1 @@
+# config-parser-py\n\nZero-dependency Python CLI.\n\n```bash\npython3 config_parser.py\n```\n
